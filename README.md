@@ -37,5 +37,16 @@
 
 ---
 
+## 🚀 Projects
 
- *Open to internship opportunities'/^## .*Projects/,' ../README_FULL.md > README.md
+### ⏱️ [Cooldown: Gaming API Rate Limiter](https://github.com/PallySaiDeekshith/cooldown-rate-limiter) · [Live Demo](https://cooldown-rate-limiter.vercel.app)
+Protects game APIs from spam and bots, and compares Fixed Window, Sliding Window and Token Bucket algorithms side by side.  
+**Tech:** Java 21, Spring Boot 3, JUnit 5, HTML, CSS, JavaScript
+
+### 🔗 [URL Shortener](https://github.com/PallySaiDeekshith/url-shortener) · [Live Demo](https://sdx1.vercel.app)
+Creates short links with optional custom aliases and tracks clicks.  
+**Tech:** Java 21, Spring Boot, Spring Data JPA, H2, HTML, CSS, JavaScript
+
+---
+
+⭐ *Open to internship opportunities!*
